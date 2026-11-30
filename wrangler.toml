@@ -1,0 +1,9 @@
+name = "aiventure-email"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Adresa publică *.workers.dev răspunde doar /stare (nu trimite nimic); trimiterea merge doar prin service binding.
+workers_dev = true
+
+# Secretul RESEND_API_KEY se pune o singură dată în Cloudflare:
+# Workers & Pages → aiventure-email → Settings → Variables and Secrets → Add → Secret.
