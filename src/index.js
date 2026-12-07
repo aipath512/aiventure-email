@@ -20,7 +20,7 @@ import { WorkerEntrypoint } from 'cloudflare:workers';
 
 const EXPEDITOR_ADRESA = 'alerts@eu-ai-act-ready.eu';   // domeniu verificat în Resend
 const EXPEDITOR_NUME = 'AiVenture';
-const RASPUNS_IMPLICIT = 'contact@5thelement.ai';
+const RASPUNS_IMPLICIT = 'contact@aiventure.ro';   // D13, 2026-12-07
 const MAX_DESTINATARI = 3;
 const MAX_HTML = 400000;
 

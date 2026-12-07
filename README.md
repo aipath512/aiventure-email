@@ -4,7 +4,7 @@ Trimiterea e-mailurilor (Resend) pentru **toate site-urile AiVenture**, dintr-un
 
 - Cheia Resend stă **doar aici**, ca secret `RESEND_API_KEY` al Worker-ului `aiventure-email`.
 - Site-urile îl apelează printr-o **legătură internă Cloudflare (service binding)**, nu prin internet. Nimeni din afară nu poate trimite e-mailuri prin el.
-- Expeditor fix: `alerts@eu-ai-act-ready.eu` (domeniu verificat în Resend); răspunsurile merg implicit la `contact@5thelement.ai`.
+- Expeditor fix: `alerts@eu-ai-act-ready.eu` (domeniu verificat în Resend); răspunsurile merg implicit la `contact@aiventure.ro`.
 
 ## Cum îl folosește un site
 
